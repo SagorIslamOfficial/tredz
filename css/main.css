@@ -1,0 +1,948 @@
+/*! HTML5 Boilerplate v5.3.0 | MIT License | https://html5boilerplate.com/ */
+
+/*
+ * What follows is the result of much research on cross-browser styling.
+ * Credit left inline and big thanks to Nicolas Gallagher, Jonathan Neal,
+ * Kroc Camen, and the H5BP dev community and team.
+ */
+
+/* ==========================================================================
+   Base styles: opinionated defaults
+   ========================================================================== */
+
+html {
+    color: #222;
+    font-size: 1em;
+    line-height: 1.4;
+}
+
+/*
+ * Remove text-shadow in selection highlight:
+ * https://twitter.com/miketaylr/status/12228805301
+ *
+ * These selection rule sets have to be separate.
+ * Customize the background color to match your design.
+ */
+
+::-moz-selection {
+    background: #b3d4fc;
+    text-shadow: none;
+}
+
+::selection {
+    background: #b3d4fc;
+    text-shadow: none;
+}
+
+/*
+ * A better looking default horizontal rule
+ */
+
+hr {
+    display: block;
+    height: 1px;
+    border: 0;
+    border-top: 1px solid #ccc;
+    margin: 1em 0;
+    padding: 0;
+}
+
+/*
+ * Remove the gap between audio, canvas, iframes,
+ * images, videos and the bottom of their containers:
+ * https://github.com/h5bp/html5-boilerplate/issues/440
+ */
+
+audio,
+canvas,
+iframe,
+img,
+svg,
+video {
+    vertical-align: middle;
+}
+
+/*
+ * Remove default fieldset styles.
+ */
+
+fieldset {
+    border: 0;
+    margin: 0;
+    padding: 0;
+}
+
+/*
+ * Allow only vertical resizing of textareas.
+ */
+
+textarea {
+    resize: vertical;
+}
+
+/* ==========================================================================
+   Browser Upgrade Prompt
+   ========================================================================== */
+
+.browserupgrade {
+    margin: 0.2em 0;
+    background: #ccc;
+    color: #000;
+    padding: 0.2em 0;
+}
+
+/* ==========================================================================
+   Author's custom styles
+   ========================================================================== */
+@font-face{
+    font-family: sl;
+    src:url(../fonts/SourceSansPro-Light.ttf);
+}@font-face{
+    font-family: sr;
+    src:url(../fonts/SourceSansPro-Regular.ttf);
+}
+      /* Top Header Start */
+
+
+.top-header {
+  border-bottom: 1px solid #EBEBEB;
+}
+.top-right h1 {
+  font-size: 15px;
+  font-family: sl;
+  color: #666666;
+}
+.top-left h2 {
+  font-size: 15px;
+  float: right;
+  font-family: sl;
+  color: #666666;
+}
+
+      /* Top Header End */
+
+      /* Logo Side Start */
+
+.logo-side {
+    border-bottom: 1px solid #EBEBEB;
+}
+
+.logo {
+    padding: 20px 0px;
+}
+.search-bar {
+    padding-top: 23px;
+}
+.search-bar form input {
+    width: 100%;
+    height: 50px;
+    position: relative;
+    border-radius: 50px;
+    border: 1px solid #D6201A;
+    color: #666;
+    padding-left: 30px;
+    font-size: 20px;
+    font-family: sr;
+}
+
+.search-bar form button i {
+    color: #fff;
+}
+.search-bar form button {
+    position: absolute;
+    right: 15px;
+    background: #D6201A;
+    border: 0;
+    font-size: 20px;
+    padding: 11px 40px;
+    border-radius: 5px 50px 50px 5px;
+}
+
+.top-icons {
+    font-size: 20px;
+    padding-top: 35px;
+}
+
+.top-icons a {
+    color: #000;
+    padding-right: 11px;
+    text-decoration: none;
+}
+
+
+      /* Logo Side Start */
+
+      /* Manu Bar Start */
+
+.manu-bar {
+    font-size: 16px;
+    font-family: sr;
+    padding: 15px 0;
+}
+.mr {
+    list-style: none;
+    margin-left: -40px;
+    margin-bottom: 0;
+}
+.mr li {
+    display: inline-block;
+    padding-right: 13px;
+    position: relative;
+}
+
+.mr li a {
+    text-decoration: none;
+    color: #373737;
+}
+
+.ml {
+    list-style: none;
+    float: right;
+    margin-bottom: 0;
+}
+.ml li {
+    display: inline-block;
+    padding-left: 13px;
+}
+
+.ml li a {
+    text-decoration: none;
+    color: #373737;
+}
+
+.mr li:hover>a, .mr li.active>a {
+  color: #D6201A;
+}
+
+.mr li ul {
+  position: absolute;
+  background: #fff;
+  width: 145px;
+  top: 85px;
+  text-align: left;
+  padding-left: 20px;
+  transition: .3s;
+  visibility: hidden;
+  opacity: 0;
+}
+.mr li ul li {
+  display: block;
+}
+.mr li ul li a {
+  color: #373737;
+  padding-bottom: 15px;
+  display: block;
+}
+
+.mr li:hover ul{
+  opacity: 1;
+  visibility: visible;
+  top: 35px;
+}
+
+
+      /* Manu Bar End */
+
+
+      /* Header Image Start */
+
+.slide {
+	background-image: url(../img/header-img.png);
+	width: 100%;
+	height: 100vh;
+	background-size: cover;
+}
+.header-text-area {
+  padding-top: 20%;
+}
+.header-text-area h1 {
+  font-size: 50px;
+  font-family: sr;
+  padding-bottom: 20px;
+  line-height: 62px;
+}
+.header-text-area h1 span {
+  color: #D6201A;
+}
+.header-text-area a {
+  text-decoration: none;
+  color: #ffff;
+  background: #D6201A;
+  font-size: 15px;
+  padding: 14px 25px;
+  border-radius: 15px;
+}
+.header-text-area a:hover {
+  background: #333333;
+  color: #fff;
+  transition: .5s;
+}
+
+      /* Header Image End */
+
+      /*Header Next Start*/
+
+
+.header-next {
+  padding: 85px 0;
+}
+
+.header-text-content {
+  background: #F4F4F4;
+  display: inline-block;
+  width: 100%;
+}
+.h-icon {
+  float: left;
+  font-size: 25px;
+  color: #D6201A;
+  background: #fff;
+  margin: 33px;
+  border-radius: 50px;
+  height: 55px;
+  width: 55px;
+  padding-left: 13px;
+  padding-top: 9px;
+}
+.h-text {
+  float: right;
+  margin-right: 30px;
+}
+.h-text h1 {
+  font-size: 20px;
+  font-family: sr;
+  color: #373737;
+}
+.h-text p {
+  font-size: 14px;
+  font-family: sl;
+  color: #7b7b7b;
+}
+
+      /*Header Next End*/
+
+
+      /*Big Products Start*/
+
+.big-products {
+	padding-bottom: 55px;
+}
+
+.bike-store {
+background: #FBFBFB;
+width: 100%;
+}
+.bst-left {
+float: right;
+margin-top: 35px;
+}
+.bst-right {
+float: left;
+padding-left: 25px;
+padding-bottom: 25px;
+}
+.bst-right h1 {
+font-family: sr;
+color: #373737;
+font-size: 24px;
+}
+.bst-right a {
+color: #D6201A;
+font-size: 14px;
+font-family: sr;
+text-decoration: none;
+}
+.bst-right a span {
+font-size: 14px;
+padding-left: 5px;
+font-weight: bold;
+}
+.bst-left span {
+font-size: 14px;
+color: #fff;
+background: #7A7A7A;
+padding: 12px 20px;
+border-radius: 15px 0 0 15px;
+}
+
+.bike-store-img {
+text-align: center;
+padding-bottom: 30px;
+height: 385px;
+}
+
+
+.choth-store-img a img {
+  padding-top: 35px;
+  padding-bottom: 25px;
+}
+.choth-store-img {
+  height: 385px;
+}
+
+
+.sp-1 {
+  width: 100%;
+  margin-top: 15px;
+  padding-top: 25px;
+  background: #FBFBFB;
+  display: inline-block;
+  padding-left: 25px;
+  height: 300px;
+}
+.sp1-texts {
+  font-family: sr;
+  display: inline-block;
+}
+.sp1-img1 {
+  float: right;
+  display: inline-block;
+  padding-right: 25px;
+  padding-top: 20px;
+}
+.sp1-texts h1 {
+  font-size: 24px;
+  margin: 0;
+  padding-bottom: 10px;
+}
+.sp1-texts a {
+  color: #D6201A;
+  text-decoration: none;
+}
+.sp1-texts a span {
+  padding-left: 7px;
+}
+.sp1-img2 {
+  padding-top: 45px;
+}
+.sp1-img3 {
+  text-align: center;
+  padding-top: 13px;
+}
+
+
+
+  /*Big Products End*/
+
+
+
+  /*Latest Products Start*/
+
+
+  .protfolio-text {
+  	position: absolute;
+  	z-index: 9999;
+  }
+.protfolio-text h1 {
+font-size: 12px;
+color: #fff;
+background: #858585;
+padding: 7px 10px 7px 20px;
+border-radius: 0px 10px 10px 0px;
+}
+.manu-bar2 nav ul li:before {
+position: absolute;
+content: "";
+background: #D6201A;
+width: 50px;
+height: 1px;
+bottom: 35px;
+left: 50%;
+transform: translateX(-50%);
+}
+
+.latest-products-header h1 {
+font-size: 36px;
+color: #373737;
+text-align: center;
+margin: 0;
+padding-bottom: 30px;
+}
+.manu-bar2 {
+text-align: center;
+}
+.manu-bar2 nav ul li {
+	list-style: none;
+	display: inline-block;
+	padding: 15px 15px 50px;
+	font-size: 18px;
+	font-family: sr;
+	color: #333333;
+	cursor: pointer;
+}
+
+
+.protfolio-img {
+	width: 100%;
+	height: 300px;
+	background: #FBFBFB;
+	position: relative;
+	border-radius: 3px;
+}
+
+.protfolio-img img {
+	padding-top: 35%;
+	padding-left: 7.5%;
+	opacity: 1;
+	backface-visibility: hidden;
+	transition: .5s;
+	display: block;
+}
+.single-protfolio {
+	padding-bottom: 25px;
+	position: relative;
+}
+.protfolio-text h1 {
+  font-size: 12px;
+  color: #fff;
+  background: #858585;
+  padding: 7px 10px 7px 20px;
+  border-radius: 0px 10px 10px 0px;
+}
+.protfolio-text h2 {
+  font-size: 12px;
+  color: #fff;
+  padding: 7px 10px 7px 20px;
+  border-radius: 0px 10px 10px 0px;
+  background: #D6201A;
+}
+.protfolio-icons {
+	position: absolute;
+	top: 50%;
+	text-align: center;
+	left: 0;
+	right: 0;
+	opacity: 0;
+	transition: .5s;
+}
+
+.protfolio-icons a i {
+	font-size: 15px;
+	margin: 0px 10px;
+	background: #fff;
+	padding: 15px;
+	border-radius: 50px;
+	color: #000;
+}
+.protfolio-icons a i:hover{
+    background: #D6201A;
+    color: #fff;
+    transition: .3s;
+}
+.single-protfolio:hover .protfolio-bottom-texs{
+    background: #E6E6E6;
+    transition: .5s;
+    border-radius: 3px;
+}
+.single-protfolio:hover .protfolio-img{
+    background: #C6C6C6;
+    transition: .5s;
+    cursor: pointer;
+}
+.single-protfolio:hover .protfolio-icons {
+  opacity: 1;
+}
+
+.protfolio-bottom-texs h3 {
+  font-size: 16px;
+  color: #333333;
+  font-family: sr;
+  text-align: center;
+  padding-bottom: 10px;
+}
+.protfolio-bottom-texs p {
+  color: #373737;
+  font-size: 18px;
+  font-family: sr;
+  text-align: center;
+}
+
+.price-side h5 {
+  float: left;
+  color: #373737;
+  font-size: 18px;
+  padding-left: 60px;
+}
+.price-side h6 {
+  float: right;
+  padding-right: 60px;
+  font-size: 18px;
+  color: #D6201A;
+}
+.price-side {
+  font-family: sr;
+  padding-bottom: 50px;
+}
+
+.protfolio-bottom-texs a {
+	text-align: center;
+	font-size: 14px;
+	font-family: sr;
+	margin-left: 58px;
+	padding: 10px 30px;
+	border: 1px solid #CBCBCB;
+	color: #333333;
+	display: inline-block;
+	text-align: ;
+	border-radius: 50px;
+	text-decoration: none;
+	margin-bottom: 12px;
+}
+.protfolio-bottom-texs a span {
+  padding-left: 10px;
+}
+.protfolio-bottom-texs a:hover {
+  background: #D6201A;
+  color: #fff;
+  transition: .5s;
+  border: ;
+  border-color: #D6201A;
+}
+
+
+  /*Latest Products End*/
+
+
+  /*Brand Logo Start*/
+
+  .brandLogo {
+    padding: 75px 0;
+    background: #F7F7F7;
+  }
+  .brandLogoImg a img {
+    padding: 0 14px;
+  }
+  .brandLogoImg a img:hover {
+    padding: 0 5px;
+  }
+
+  /*Brand Logo End*/
+
+
+  /*Newsletters Start*/
+
+
+  .newstellerTexts h1 {
+    color: #373737;
+    font-size: 24px;
+    font-family: sr;
+    margin: 0;
+  }
+  .newstellerTexts h1 span {
+    color: #D9201A;
+    font-size: 36px;
+  }
+  .emailNewsletter form {
+    float: right;
+    height: ;
+  }
+  .emailNewsletter form input {
+    width: 385px;
+    height: 50px;
+    border: 1px solid #D9201A;
+    border-radius: 50px 0px 0px 50px;
+    padding-left: 30px;
+    color: #979797;
+    font-size: 14px;
+    font-family: sr;
+    background: #fff;
+  }
+  .newsletters {
+    background: #FBFBFB;
+    padding: 50px 0px;
+  }
+  .emailNewsletter form button {
+    right: 0;
+    padding-bottom: 15px;
+    padding-top: 15px;
+    background: #D9201A;
+    border: none;
+    width: 100px;
+    border-radius: 0px 50px 50px 0px;
+    margin-left: -5px;
+  }
+  .emailNewsletter form button a {
+    color: #fff;
+  }
+
+
+  /*Newsletters End*/
+
+
+  /*Footer Start*/
+
+
+  .fotter {
+    background: #F7F7F7;
+    padding: 50px 0px;
+  }
+  .headingTexs h1 {
+    color: #373737;
+    font-size: 20px;
+    font-family: sr;
+    padding-bottom: 20px;
+  }
+  .subTexs {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    font-size: 15px;
+    font-family: sl;
+  }
+  .subTexs li a {
+    text-decoration: none;
+    color: #7b7b7b;
+  }
+  .subTexs li {
+    padding-bottom: 7px;
+  }
+  .subTexs li a:hover {
+    border: 1px solid #D7D7D7;
+    border-radius: 3px;
+    padding: 5px;
+  }
+
+  .footerIcons a i {
+    margin-bottom: 40px;
+    color: #000;
+    background: #fff;
+    border-radius: 50px;
+    height: 50px;
+    width: 50px;
+    text-align: center;
+    padding-top: 17px;
+    font-size: 18px;
+  }
+  .footerIcons a i:hover {
+    background: #D9201A;
+    color: #fff;
+    transition: 0.2s;
+  }
+  .footerBrandSponsers a img {
+    padding-right: 30px;
+  }
+
+  /*Footer End*/
+
+
+/*CopyRight Start*/
+
+
+.copyRight {
+  padding: 10px 0;
+  background: #EEE;
+  font-family: sl;
+}
+.crRight h1 {
+  font-size: 14px;
+  color: #7b7b7b;
+}
+.crRight h1 a {
+  color: #7b7b7b;
+  padding-right: 10px;
+  text-decoration: none;
+}
+.crRight h1 a:hover {
+  color: #D9201A;
+  background: #fff;
+  padding: 7px 10px;
+  border-radius: 6px;
+  transition: .2s;
+}
+.crLeft {
+	font-family: sl;
+	padding-top: 19px;
+	float: right;
+}
+.crLeft a {
+	font-size: 14px;
+	color: #7b7b7b;
+	text-decoration: none;
+}
+.crLeft span a {
+  padding-left: 50px;
+}
+
+/*CopyRight End*/
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      ==========================================================================
+         Helper classes
+         ==========================================================================
+
+      * Hide visually and from screen readers
+
+      .hidden {
+          display: none !important;
+      }
+
+/*
+ * Hide only visually, but have it available for screen readers:
+ * http://snook.ca/archives/html_and_css/hiding-content-for-accessibility
+ */
+
+.visuallyhidden {
+    border: 0;
+    clip: rect(0 0 0 0);
+    height: 1px;
+    margin: -1px;
+    overflow: hidden;
+    padding: 0;
+    position: absolute;
+    width: 1px;
+}
+
+/*
+ * Extends the .visuallyhidden class to allow the element
+ * to be focusable when navigated to via the keyboard:
+ * https://www.drupal.org/node/897638
+ */
+
+.visuallyhidden.focusable:active,
+.visuallyhidden.focusable:focus {
+    clip: auto;
+    height: auto;
+    margin: 0;
+    overflow: visible;
+    position: static;
+    width: auto;
+}
+
+/*
+ * Hide visually and from screen readers, but maintain layout
+ */
+
+.invisible {
+    visibility: hidden;
+}
+
+/*
+ * Clearfix: contain floats
+ *
+ * For modern browsers
+ * 1. The space content is one way to avoid an Opera bug when the
+ *    `contenteditable` attribute is included anywhere else in the document.
+ *    Otherwise it causes space to appear at the top and bottom of elements
+ *    that receive the `clearfix` class.
+ * 2. The use of `table` rather than `block` is only necessary if using
+ *    `:before` to contain the top-margins of child elements.
+ */
+
+.clearfix:before,
+.clearfix:after {
+    content: " "; /* 1 */
+    display: table; /* 2 */
+}
+
+.clearfix:after {
+    clear: both;
+}
+
+/* ==========================================================================
+   EXAMPLE Media Queries for Responsive Design.
+   These examples override the primary ('mobile first') styles.
+   Modify as content requires.
+   ========================================================================== */
+
+@media only screen and (min-width: 35em) {
+    /* Style adjustments for viewports that meet the condition */
+}
+
+@media print,
+       (-webkit-min-device-pixel-ratio: 1.25),
+       (min-resolution: 1.25dppx),
+       (min-resolution: 120dpi) {
+    /* Style adjustments for high resolution devices */
+}
+
+/* ==========================================================================
+   Print styles.
+   Inlined to avoid the additional HTTP request:
+   http://www.phpied.com/delay-loading-your-print-css/
+   ========================================================================== */
+
+@media print {
+    *,
+    *:before,
+    *:after,
+    *:first-letter,
+    *:first-line {
+        background: transparent !important;
+        color: #000 !important; /* Black prints faster:
+                                   http://www.sanbeiji.com/archives/953 */
+        box-shadow: none !important;
+        text-shadow: none !important;
+    }
+
+    a,
+    a:visited {
+        text-decoration: underline;
+    }
+
+    a[href]:after {
+        content: " (" attr(href) ")";
+    }
+
+    abbr[title]:after {
+        content: " (" attr(title) ")";
+    }
+
+    /*
+     * Don't show links that are fragment identifiers,
+     * or use the `javascript:` pseudo protocol
+     */
+
+    a[href^="#"]:after,
+    a[href^="javascript:"]:after {
+        content: "";
+    }
+
+    pre,
+    blockquote {
+        border: 1px solid #999;
+        page-break-inside: avoid;
+    }
+
+    /*
+     * Printing Tables:
+     * http://css-discuss.incutio.com/wiki/Printing_Tables
+     */
+
+    thead {
+        display: table-header-group;
+    }
+
+    tr,
+    img {
+        page-break-inside: avoid;
+    }
+
+    img {
+        max-width: 100% !important;
+    }
+
+    p,
+    h2,
+    h3 {
+        orphans: 3;
+        widows: 3;
+    }
+
+    h2,
+    h3 {
+        page-break-after: avoid;
+    }
+}
